@@ -47,11 +47,15 @@ a{color:var(--ink);text-decoration:none}
 .tools-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .tool-card{background:var(--panel);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:32px;display:flex;flex-direction:column;gap:16px}
 .tool-heading{display:flex;align-items:center;gap:14px}
-.tool-logo-box{width:52px;height:52px;min-width:52px;border-radius:12px;overflow:hidden;background:var(--line);display:flex;align-items:center;justify-content:center}
+.tool-logo-box{width:46px;height:46px;min-width:46px;border-radius:12px;overflow:hidden;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 .tool-logo-box img{width:100%;height:100%;object-fit:cover}
+.tool-card[data-accent="blue"] .tool-logo-box{background:var(--blue)}
+.tool-card[data-accent="mint"] .tool-logo-box{background:var(--mint)}
+.tool-card[data-accent="peach"] .tool-logo-box{background:var(--peach)}
+.tool-card[data-accent="lav"] .tool-logo-box{background:var(--lav)}
 .tool-number{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .tool-content h3{font-size:22px;font-weight:700}
-.subtitle{font-size:13.5px;font-weight:600;margin-top:2px}
+.subtitle{font-size:19px;font-weight:700;margin-top:2px;letter-spacing:-.01em}
 .tool-card[data-accent="blue"] .subtitle{color:var(--blue)}
 .tool-card[data-accent="mint"] .subtitle{color:var(--mint)}
 .tool-card[data-accent="peach"] .subtitle{color:var(--peach)}
