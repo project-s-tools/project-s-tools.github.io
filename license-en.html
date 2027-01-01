@@ -151,6 +151,7 @@
     <input type="hidden" name="from_name" value="Project S license form">
     <input type="hidden" name="redirect" value="https://www.projectstools.org/license-sent-en.html">
     <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+    <input type="hidden" name="replyto" id="replyto-field" value="">
 
     <div class="field">
       <label for="name">Full name <span class="required-star">*</span></label>
@@ -244,6 +245,8 @@
       return blockedDomains.indexOf(domain) !== -1;
     }
 
+    var replytoField = document.getElementById('replyto-field');
+
     form.addEventListener('submit', function(e){
       var email = emailInput.value.trim();
       if(domainIsBlocked(email)){
@@ -252,6 +255,9 @@
         emailInput.focus();
       } else {
         emailField.classList.remove('has-error');
+        // Make sure replies to the notification email go to the
+        // applicant's own address, not to Web3Forms' sending address.
+        replytoField.value = email;
       }
     });
 
