@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://projectstools.org/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://projectstools.org/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://projectstools.org/pl.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://projectstools.org/"/>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://projectstools.org/pl.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://projectstools.org/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://projectstools.org/pl.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://projectstools.org/"/>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://projectstools.org/story-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://projectstools.org/story-en.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://projectstools.org/story.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://projectstools.org/story-en.html"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://projectstools.org/story.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://projectstools.org/story-en.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://projectstools.org/story.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://projectstools.org/story-en.html"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://projectstools.org/license-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://projectstools.org/license-en.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://projectstools.org/license.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://projectstools.org/license-en.html"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://projectstools.org/license.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://projectstools.org/license-en.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://projectstools.org/license.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://projectstools.org/license-en.html"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+</urlset>

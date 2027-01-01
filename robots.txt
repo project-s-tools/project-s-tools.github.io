@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /license-sent.html
+Disallow: /license-sent-en.html
+
+Sitemap: https://projectstools.org/sitemap.xml
