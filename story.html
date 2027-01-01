@@ -1,93 +1,40 @@
 <!DOCTYPE html>
 <html lang="pl">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Skąd się to wzięło? — Project S:</title>
-<meta name="description" content="Historia powstania Project S: DE, DEVS, QC i modułu Audit 2.0.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter:ital@1&display=swap" rel="stylesheet">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Historia powstania Project S: DE, DEVS, QC oraz modułu Audit 2.0."><title>Skąd się to wzięło? — Project S:</title><link rel="icon" type="image/svg+xml" href="assets/images/logo-master.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Inter:ital@1&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="style-pastel.css?v=20261231-2">
 <style>
-  :root{
-    --bg:#0c1220;
-    --surface:#131b2e;
-    --border:#26314a;
-    --text:#e7ecf5;
-    --muted:#8d97ad;
-    --accent:#5b8cf2;
-  }
-  *{box-sizing:border-box;}
-  html,body{margin:0;padding:0;}
-  body{
-    background:var(--bg);
-    color:var(--text);
-    font-family:'Inter',system-ui,-apple-system,sans-serif;
-    line-height:1.7;
-  }
-  a{color:var(--accent);}
-  .topbar{
-    display:flex;align-items:center;justify-content:space-between;
-    padding:20px 28px;border-bottom:1px solid var(--border);
-  }
-  .brand{
-    font-weight:700;font-size:1.05rem;letter-spacing:0.01em;color:var(--text);
-    text-decoration:none;
-  }
-  .brand span{color:var(--accent);}
-  .back-link{
-    font-size:0.9rem;color:var(--muted);text-decoration:none;
-  }
-  .back-link:hover{color:var(--text);}
-  main{
-    max-width:680px;margin:0 auto;padding:56px 24px 96px;
-  }
-  h1{
-    font-size:2rem;font-weight:700;margin:0 0 8px;letter-spacing:-0.01em;
-  }
-  .byline{
-    color:var(--muted);font-size:0.92rem;margin:0 0 44px;
-  }
-  .intro{
-    font-style:italic;color:var(--muted);font-size:1.02rem;
-    border-left:2px solid var(--border);padding-left:18px;margin:0 0 34px;
-  }
-  p{
-    font-size:1.02rem;margin:0 0 22px;color:var(--text);
-  }
-  h2{
-    font-size:1.35rem;font-weight:700;margin:44px 0 18px;letter-spacing:-0.005em;
-  }
-  strong{color:var(--text);}
-  .signature{
-    margin-top:48px;padding-top:24px;border-top:1px solid var(--border);
-    color:var(--muted);font-style:italic;
-  }
-  .license-callout{
-    margin-top:40px;padding:22px 24px;background:var(--surface);
-    border:1px solid var(--border);border-radius:8px;
-  }
-  .license-callout p{margin:0;}
-  .license-callout a{font-weight:600;}
-  footer a{color:#f5b942;}
-  footer{
-    max-width:680px;margin:0 auto;padding:0 24px 48px;
-    color:var(--muted);font-size:0.82rem;
-  }
+  .story-main{padding-top:48px;padding-bottom:96px}
+  .story-header{margin-bottom:40px}
+  .story-header h1{font-size:clamp(32px,5vw,46px);font-weight:800;margin:14px 0 10px}
+  .byline{color:var(--muted);font-size:14px;font-family:'IBM Plex Mono',monospace}
+  .story-intro{font-style:italic;color:var(--muted);font-size:17px;line-height:1.7;border-left:3px solid var(--blue);padding-left:20px;margin:0 0 34px}
+  .story-body p{font-size:16px;line-height:1.8;color:var(--ink);margin:0 0 22px}
+  .story-body h2{font-size:clamp(22px,2.8vw,26px);font-weight:800;margin:48px 0 18px}
+  .story-body strong{color:var(--ink)}
+  .story-body a{color:var(--blue);text-decoration:underline;text-underline-offset:3px;font-weight:600}
+  .license-callout{margin-top:40px;padding:26px 28px;background:var(--blue-soft);border:1px solid var(--line);border-radius:16px}
+  .license-callout p{margin:0;color:var(--ink)}
+  .signature{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-style:italic}
 </style>
 </head>
 <body>
 
-<div class="topbar">
-  <a class="brand" href="index.html">Project S<span>:</span></a>
-  <a class="back-link" href="index.html">← Strona główna</a>
-</div>
+<header class="hero" style="background:var(--bg)">
+<nav class="nav container">
+  <div class="brand"><img class="brand-logo" src="assets/images/logo-master.svg" alt=""><span>Project S:</span></div>
+  <div class="nav-links"><a href="pl.html">← Strona główna</a><a href="story-en.html">EN</a></div>
+</nav>
+</header>
 
-<main>
-  <h1>Skąd się to wzięło?</h1>
+<main class="container narrow story-main">
+  <div class="story-header">
+    <div class="eyebrow">HISTORIA POWSTANIA</div>
+    <h1>Skąd się to wzięło?</h1>
+    <p class="byline">Marcin W. Zieliński · Lato 2026</p>
+  </div>
 
-  <p class="intro">Wakacje 2026. Fala upałów, jakiej Warszawa nie pamięta od lat. W dzień nie da się pracować w ogóle a wieczory poświęca się na rozrywkę, czyli zadania, o których nie wiadomo, czy kiedykolwiek przyniosą komuś jakikolwiek pożytek. Szczególnie w badaniach, w których od dłuższego już czasu jakość danych zdaje się mieć coraz mniejsze znaczenie.</p>
+  <p class="story-intro">Wakacje 2026. Fala upałów, jakiej Warszawa nie pamięta od lat. W dzień nie da się pracować w ogóle a wieczory poświęca się na rozrywkę, czyli zadania, o których nie wiadomo, czy kiedykolwiek przyniosą komuś jakikolwiek pożytek. Szczególnie w badaniach, w których od dłuższego już czasu jakość danych zdaje się mieć coraz mniejsze znaczenie.</p>
 
+  <div class="story-body">
   <p>Bezpośrednim impulsem powstania programu był widok, którego nikt, kto zajmuje się przetwarzaniem danych, nie powinien oglądać bez uprzedniego psychicznego przygotowania: studenci wprowadzający dane ankietowe wprost do komórek popularnego programu biurowego bądź też nieznacznie od nich sprytniejsi — choć wciąż niewystarczająco — przepisujący je ręcznie do internetowego formularza. Rozwiązanie drugie, wprawdzie odrobinę lepsze, pozostaje niemal tym samym generatorem błędu, tyle że w nowym opakowaniu, do którego dołączono bonus w postaci znacząco wydłużonego czasu pracy. Czasu, który znacznie rozsądniej można byłoby przeznaczyć na właściwą walidację danych zamiast na ich bezrefleksyjne przepisywanie.</p>
 
   <p>Ktoś mógłby w tym miejscu słusznie zauważyć, że programy do wprowadzania danych istnieją od dawna i mają swoją własną, niekiedy szacowną historię. To prawda. Wśród rozwiązań krajowych wspomnieć można choćby legendarne WD (nie mylić ze smarem do łańcuchów rowerowych, choć na łańcuchy danych działało dokładnie tak jak smar na rowerowe) autorstwa Wojciecha Niepokojczyckiego. Program pochodził z czasów, gdy przetwarzanie danych sondażowych w Polsce kształtowali ludzie tacy jak Zbigniew Sawiński, znany z olbrzymiego wkładu w ten obszar (i nie tylko!). WD szybko rozeszło się po środowisku. Korzystały z niego kolejne zespoły i firmy badawcze, w tym Lutey HC, a jego legenda okazała się na tyle trwała, że odwołał się do niej późniejszy, już windowsowy DGS stanowiący rozwinięcie aplikacji DEDAL i DESAS od YAC Software, używanych w Millward Brown SMG/KRC. Oprócz rozmaitych udogodnień DGS zachowywał wsteczną zgodność ze składnią języka WD, co czyniło go bezpośrednim następcą i kontynuatorem chlubnej tradycji. Na obu tych programach pracowano w swoim czasie chyba w większości agencji badawczych w Polsce. Część ich ograniczeń, takich jak uproszczona, jednowarunkowa składnia czy nakładane lejkowo filtry utrudniające bardziej zaawansowany routing, wyeliminowano w kolejnych wersjach Punchera produkcji URUSoft. To właśnie w nim wczytano na przykład wszystkie edycje Polskiego Generalnego Sondażu Społecznego od 2005 roku włącznie.</p>
@@ -127,11 +74,10 @@
   </div>
 
   <p class="signature">Marcin W. Zieliński<br>Lato 2026</p>
+  </div>
 </main>
 
-<footer>
-  Project S: · Kontakt: <a href="mailto:contact@projectstools.org">contact@projectstools.org</a>
-</footer>
+<footer><div class="container footer-content"><strong>Project S:</strong><span>Oprogramowanie badawcze dla nauk sondażowych</span><span>Kontakt: <a href="mailto:contact@projectstools.org">contact@projectstools.org</a></span></div></footer>
 
 </body>
 </html>
